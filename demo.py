@@ -1,42 +1,35 @@
-# Student Management System
+# Employee Salary Calculator
 
-# Function to calculate grade
-def calculate_grade(marks):
-    if marks >= 90:
-        return "A Grade"
-    elif marks >= 75:
-        return "B Grade"
-    elif marks >= 60:
-        return "C Grade"
-    elif marks >= 35:
-        return "D Grade"
-    else:
-        return "Fail"
+# Get employee details
+emp_name = input("Enter Employee Name: ")
+emp_id = int(input("Enter Employee ID: "))
 
+# Get basic salary
+basic_salary = float(input("Enter Basic Salary: "))
 
-# Get student details
-name = input("Enter Student Name: ")
-roll_number = int(input("Enter Roll Number: "))
+# Calculate allowances
+hra = basic_salary * 0.20
+da = basic_salary * 0.10
+bonus = basic_salary * 0.05
 
-# Get marks
-marks = []
+# Calculate gross salary
+gross_salary = basic_salary + hra + da + bonus
 
-for i in range(1, 4):
-    mark = float(input(f"Enter Subject {i} Marks: "))
-    marks.append(mark)
+# Calculate deductions
+pf = basic_salary * 0.12
 
-# Calculate total and average
-total = sum(marks)
-average = total / len(marks)
+# Calculate net salary
+net_salary = gross_salary - pf
 
-# Calculate grade
-grade = calculate_grade(average)
+# Display salary details
+print("\n===== EMPLOYEE SALARY DETAILS =====")
 
-# Display student report
-print("\n------ STUDENT REPORT ------")
-print("Student Name:", name)
-print("Roll Number:", roll_number)
-print("Subject Marks:", marks)
-print("Total Marks:", total)
-print("Average Marks:", average)
-print("Grade:", grade)
+print("Employee Name:", emp_name)
+print("Employee ID:", emp_id)
+print("Basic Salary:", basic_salary)
+print("HRA:", hra)
+print("DA:", da)
+print("Bonus:", bonus)
+print("Gross Salary:", gross_salary)
+print("PF Deduction:", pf)
+print("Net Salary:", net_salary)
