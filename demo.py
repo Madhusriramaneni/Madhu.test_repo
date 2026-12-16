@@ -11,7 +11,7 @@ def calculate_grade(marks):
     elif marks >= 35:
         return "D Grade"
     else:
-        return "Fail"
+        return "Fail" 
 
 
 # Get student details
