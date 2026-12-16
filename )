@@ -1,0 +1,61 @@
+[1mdiff --git a/demo.py b/demo.py[m
+[1mindex 8a63a0e..2829ee5 100644[m
+[1m--- a/demo.py[m
+[1m+++ b/demo.py[m
+[36m@@ -1,12 +1,42 @@[m
+[31m-name = "Madhu"[m
+[31m-age = 25[m
+[31m-salary = 45000.50[m
+[31m-is_employee = True[m
+[31m-[m
+[31m-print("Name:", name)[m
+[31m-print("Age:", age)[m
+[31m-print("Salary:", salary)[m
+[31m-print("Employee:", is_employee)[m
+[31m-[m
+[31m-print(type(name))[m
+[31m-print(type(age))[m
+\ No newline at end of file[m
+[32m+[m[32m# Student Management System[m
+[32m+[m
+[32m+[m[32m# Function to calculate grade[m
+[32m+[m[32mdef calculate_grade(marks):[m
+[32m+[m[32m    if marks >= 90:[m
+[32m+[m[32m        return "A Grade"[m
+[32m+[m[32m    elif marks >= 75:[m
+[32m+[m[32m        return "B Grade"[m
+[32m+[m[32m    elif marks >= 60:[m
+[32m+[m[32m        return "C Grade"[m
+[32m+[m[32m    elif marks >= 35:[m
+[32m+[m[32m        return "D Grade"[m
+[32m+[m[32m    else:[m
+[32m+[m[32m        return "Fail"[m
+[32m+[m
+[32m+[m
+[32m+[m[32m# Get student details[m
+[32m+[m[32mname = input("Enter Student Name: ")[m
+[32m+[m[32mroll_number = int(input("Enter Roll Number: "))[m
+[32m+[m
+[32m+[m[32m# Get marks[m
+[32m+[m[32mmarks = [][m
+[32m+[m
+[32m+[m[32mfor i in range(1, 4):[m
+[32m+[m[32m    mark = float(input(f"Enter Subject {i} Marks: "))[m
+[32m+[m[32m    marks.append(mark)[m
+[32m+[m
+[32m+[m[32m# Calculate total and average[m
+[32m+[m[32mtotal = sum(marks)[m
+[32m+[m[32maverage = total / len(marks)[m
+[32m+[m
+[32m+[m[32m# Calculate grade[m
+[32m+[m[32mgrade = calculate_grade(average)[m
+[32m+[m
+[32m+[m[32m# Display student report[m
+[32m+[m[32mprint("\n------ STUDENT REPORT ------")[m
+[32m+[m[32mprint("Student Name:", name)[m
+[32m+[m[32mprint("Roll Number:", roll_number)[m
+[32m+[m[32mprint("Subject Marks:", marks)[m
+[32m+[m[32mprint("Total Marks:", total)[m
+[32m+[m[32mprint("Average Marks:", average)[m
+[32m+[m[32mprint("Grade:", grade)[m
+\ No newline at end of file[m
